@@ -4,229 +4,1517 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gửi thầy một chút tâm tư</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#fff2df">
+<title>Ngày quan trọng cùng những người quan trọng💞</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+
+:root{
+--cream:#fff7e9;
+--paper:#fffdf7;
+--pink:#f5b6b5;
+--red:#e56e61;
+--yellow:#f6d879;
+--blue:#a9c9dc;
+--ink:#473b35;
+--muted:#87786c;
+--line:#eadfce
 }
 
-body {
-    background: #f5efe5;
-    color: #594b3e;
-    font-family: 'Quicksand', sans-serif;
-    padding: 30px 15px;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+background:var(--cream);
+color:var(--ink);
+font-family:'DM Sans',sans-serif;
+overflow-x:hidden
 }
 
-.page {
-    max-width: 850px;
-    margin: auto;
-    background: #fffaf1;
-    padding: 35px 25px;
-    border: 1px solid #e7d8c3;
-    box-shadow: 0 5px 25px #a18b7020;
-    border-radius: 5px;
+body:before{
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+opacity:.22;
+z-index:5;
+background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E")
 }
 
-.header {
-    text-align: center;
-    padding: 20px 0 30px;
+a{color:inherit}
+
+.wrap{
+width:min(1080px,92%);
+margin:auto
 }
 
-.small {
-    font-size: 12px;
-    letter-spacing: 3px;
-    color: #aa8c6c;
-    text-transform: uppercase;
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+font-size:12px;
+letter-spacing:.13em;
+font-weight:800
 }
 
-h1 {
-    font-family: 'Patrick Hand', cursive;
-    font-size: 42px;
-    font-weight: normal;
-    margin: 12px 0;
-    color: #80654c;
+.brand{
+font-family:Fredoka;
+color:var(--red);
+font-size:20px;
+letter-spacing:0
 }
 
-.subtitle {
-    font-size: 13px;
-    color: #9b8977;
+.pill{
+border:1px solid var(--line);
+border-radius:99px;
+padding:8px 13px;
+background:#fff9
 }
 
-.line {
-    width: 65px;
-    height: 1px;
-    background: #c7aa89;
-    margin: 20px auto;
+.hero{
+min-height:670px;
+display:grid;
+place-items:center;
+text-align:center;
+position:relative;
+padding:70px 0 100px
 }
 
-.message {
-    text-align: center;
-    font-family: 'Patrick Hand', cursive;
-    font-size: 19px;
-    line-height: 1.7;
-    max-width: 570px;
-    margin: 0 auto 35px;
-    color: #766452;
+.hero-card{
+width:min(760px,100%);
+background:var(--paper);
+border:1px solid #eee1ce;
+border-radius:9px;
+padding:58px 28px 48px;
+box-shadow:0 18px 50px #8d6d4b12;
+position:relative;
+transform:rotate(-1deg)
 }
 
-.section-title {
-    font-family: 'Patrick Hand', cursive;
-    font-size: 25px;
-    text-align: center;
-    margin: 30px 0 20px;
-    color: #98775a;
+.hero-card:before,
+.hero-card:after{
+content:"✳";
+position:absolute;
+color:var(--red);
+font-size:28px
 }
 
-.gallery {
-    display: flex;
-    justify-content: center;
-    gap: 22px;
+.hero-card:before{
+top:18px;
+left:22px
 }
 
-.photo {
-    width: 65%;
-    max-width: 350px;
-    background: white;
-    padding: 10px 10px 18px;
-    box-shadow: 0 3px 12px #8c765522;
-    transform: rotate(-1deg);
+.hero-card:after{
+right:22px;
+bottom:18px;
+color:#d7a83d
 }
 
-.photo:nth-child(even) {
-    transform: rotate(1deg);
+.kicker{
+font-size:11px;
+letter-spacing:.22em;
+text-transform:uppercase;
+color:var(--muted);
+font-weight:800
 }
 
-.photo img {
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    display: block;
-    background: #eee5d9;
+.hero h1{
+font:700 clamp(58px,12vw,112px)/.92 Fredoka;
+margin:20px 0 8px;
+color:var(--red);
+letter-spacing:-.055em
 }
 
-.caption {
-    text-align: center;
-    font-family: 'Patrick Hand', cursive;
-    font-size: 17px;
-    padding-top: 10px;
-    color: #806b57;
+.hero h1 span{
+color:var(--ink);
+display:block;
+font:italic 600 clamp(28px,5vw,44px)/1.2 'Playfair Display';
+letter-spacing:-.02em;
+margin-top:16px
 }
 
-.footer {
-    text-align: center;
-    margin-top: 45px;
-    padding-top: 20px;
-    border-top: 1px dashed #d7c4ad;
-    font-family: 'Patrick Hand', cursive;
-    color: #9b8166;
-    font-size: 18px;
+.hero p{
+max-width:480px;
+margin:22px auto;
+color:var(--muted);
+line-height:1.8
 }
 
-@media(max-width: 500px) {
-    .page {
-        padding: 25px 15px;
-    }
-
-    h1 {
-        font-size: 34px;
-    }
-
-    .gallery {
-        gap: 12px;
-    }
-
-    .photo {
-        padding: 7px 7px 13px;
-    }
-
-    .caption {
-        font-size: 14px;
-    }
-	}
-
-
-@keyframes typing {
-    from { width: 0; }
-    to { width: 100%; }
+.hero-meta{
+display:flex;
+gap:10px;
+justify-content:center;
+flex-wrap:wrap;
+margin:26px 0
 }
 
-@keyframes blink {
-    50% { border-color: transparent; }
+.hero-meta span{
+background:#fff1d6;
+border-radius:99px;
+padding:9px 14px;
+font-size:12px;
+font-weight:700
 }
 
+.btn{
+border:0;
+background:var(--red);
+color:white;
+border-radius:99px;
+padding:14px 23px;
+font:700 14px Fredoka;
+cursor:pointer;
+box-shadow:0 5px 0 #bd594f;
+transition:.2s
+}
+
+.btn:hover{
+transform:translateY(-2px);
+box-shadow:0 7px 0 #bd594f
+}
+
+.btn:active{
+transform:translateY(3px);
+box-shadow:0 2px 0 #bd594f
+}
+
+.doodle{
+position:absolute;
+font-size:42px;
+animation:float 4s ease-in-out infinite
+}
+
+.d1{left:7%;top:22%;color:#e7b64e}
+.d2{right:8%;top:28%;color:#91b9ce;animation-delay:1s}
+.d3{left:14%;bottom:12%;color:#e58b85;animation-delay:2s}
+.d4{right:13%;bottom:12%;color:#91b9ce;animation-delay:.5s}
+
+@keyframes float{
+50%{transform:translateY(-13px) rotate(10deg)}
+}
+
+.section{padding:86px 0}
+
+.section-head{
+text-align:center;
+margin-bottom:36px
+}
+
+.eyebrow{
+font-size:11px;
+letter-spacing:.2em;
+font-weight:800;
+color:var(--red);
+text-transform:uppercase
+}
+
+.section h2{
+font:700 clamp(34px,6vw,54px)/1.1 Fredoka;
+margin:10px 0
+}
+
+.section-head p{
+color:var(--muted);
+line-height:1.7;
+margin:0 auto;
+max-width:520px
+}
+
+/* THƯ RIÊNG */
+
+.intro{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:32px;
+align-items:center
+}
+
+.note{
+background:#fffdf7;
+padding:34px;
+border:1px solid var(--line);
+box-shadow:8px 8px 0 #f2dfc6;
+transform:rotate(1deg)
+}
+
+.note h3{
+font:600 28px 'Playfair Display';
+margin:0 0 14px
+}
+
+.note p{
+line-height:1.9;
+color:#75665b
+}
+
+.stamp{
+display:inline-block;
+border:2px dashed var(--red);
+border-radius:50%;
+padding:14px 12px;
+color:var(--red);
+font:700 12px Fredoka;
+transform:rotate(-12deg);
+margin-top:8px
+}
+
+/* KHUNG ẢNH */
+
+.photo-feature{
+min-height:420px;
+background:#f1d8ce;
+border:12px solid white;
+box-shadow:0 12px 30px #8d6d4b20;
+display:grid;
+place-items:center;
+position:relative;
+transform:rotate(-2deg);
+overflow:hidden
+}
+
+.photo-feature img{
+width:100%;
+height:100%;
+object-fit:cover;
+position:absolute;
+inset:0
+}
+
+.photo-placeholder{
+text-align:center;
+padding:25px;
+color:#886f65
+}
+
+.photo-placeholder b{
+display:block;
+font:600 25px Fredoka;
+margin:12px
+}
+
+.photo-placeholder small{
+line-height:1.7
+}
+
+.details{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:14px
+}
+
+.detail{
+background:#fffdf7;
+border:1px solid var(--line);
+padding:25px;
+border-radius:14px;
+text-align:center
+}
+
+.detail .emoji{font-size:28px}
+
+.detail b{
+display:block;
+font:600 20px Fredoka;
+margin:10px 0 6px
+}
+
+.detail span{
+font-size:13px;
+color:var(--muted);
+line-height:1.6
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:10px;
+margin:26px 0
+}
+
+.time{
+background:#fffdf7;
+border:1px solid var(--line);
+border-radius:12px;
+min-width:72px;
+padding:13px 8px;
+text-align:center
+}
+
+.time b{
+display:block;
+font:600 28px Fredoka;
+color:var(--red)
+}
+
+.time small{
+font-size:10px;
+color:var(--muted);
+text-transform:uppercase;
+letter-spacing:.1em
+}
+
+.closing{
+background:#f6dfd3;
+text-align:center;
+padding:78px 20px;
+border-radius:24px;
+position:relative;
+overflow:hidden
+}
+
+.closing h2{
+font:700 clamp(38px,7vw,65px) Fredoka;
+color:var(--red);
+margin:12px 0
+}
+
+.closing p{
+max-width:520px;
+margin:0 auto 25px;
+line-height:1.8;
+color:#766158
+}
+
+.footer{
+text-align:center;
+padding:35px 0 45px;
+color:var(--muted);
+font-size:11px;
+letter-spacing:.1em
+}
+
+/* POPUP */
+
+.modal{
+position:fixed;
+inset:0;
+background:#2d211dcc;
+display:none;
+place-items:center;
+z-index:20;
+padding:20px
+}
+
+.modal.show{display:grid}
+
+.modal-inner{
+background:var(--paper);
+padding:35px;
+border-radius:18px;
+max-width:430px;
+width:100%;
+text-align:center;
+position:relative
+}
+
+.modal-inner h3{
+font:700 30px Fredoka;
+color:var(--red);
+margin:0 0 12px
+}
+
+.modal-inner p{
+line-height:1.8;
+color:var(--muted)
+}
+
+.close{
+position:absolute;
+right:13px;
+top:10px;
+border:0;
+background:none;
+font-size:25px;
+cursor:pointer;
+color:var(--muted)
+}
+
+/* NƠ RƠI */
+
+.confetti{
+position:fixed;
+top:-20px;
+z-index:30;
+pointer-events:none;
+animation:fall 3.5s linear forwards;
+font-size:20px
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(650deg);
+opacity:0
+}
+}
+
+/* TÌM KIẾM TÊN */
+
+.search-panel{
+max-width:680px;
+margin:0 auto;
+background:#fffdf7;
+border:1px solid var(--line);
+border-radius:18px;
+padding:28px;
+box-shadow:0 10px 30px #8d6d4b12
+}
+
+.search-label{
+display:block;
+font-weight:800;
+font-size:13px;
+margin-bottom:10px;
+color:var(--ink)
+}
+
+.search-row{
+display:flex;
+gap:10px;
+align-items:center
+}
+
+.search-row input{
+min-width:0;
+flex:1;
+border:1px solid #e6d8c8;
+border-radius:12px;
+padding:15px 16px;
+background:#fff;
+font:15px 'DM Sans',sans-serif;
+color:var(--ink);
+outline:none
+}
+
+.search-row input:focus{
+border-color:var(--red);
+box-shadow:0 0 0 3px #e56e6120
+}
+
+.search-results{
+display:grid;
+gap:8px;
+margin-top:14px
+}
+
+.guest-result{
+width:100%;
+text-align:left;
+border:1px solid #eee1ce;
+background:#fff9ed;
+border-radius:12px;
+padding:13px 15px;
+font:600 14px 'DM Sans',sans-serif;
+color:var(--ink);
+cursor:pointer;
+transition:.2s
+}
+
+.guest-result:hover{
+background:#fff0e6;
+transform:translateY(-1px)
+}
+
+.search-hint{
+font-size:12px;
+color:var(--muted);
+line-height:1.7;
+margin:12px 0 0
+}
+
+.search-status{
+font-size:13px;
+color:var(--red);
+margin-top:12px;
+min-height:20px
+}
+
+.personal-letter{
+display:none;
+margin-top:30px;
+animation:appear .35s ease
+}
+
+.personal-letter.show{display:block}
+
+@keyframes appear{
+from{opacity:0;transform:translateY(10px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.personal-letter .note{transform:none}
+.personal-letter .note p{white-space:pre-line}
+.personal-letter .stamp{font-size:11px}
+
+.letter-topline{
+font-size:11px;
+letter-spacing:.16em;
+text-transform:uppercase;
+color:var(--red);
+font-weight:800
+}
+
+@media(max-width:700px){
+
+.hero{
+min-height:590px;
+padding:50px 0 70px
+}
+
+.hero-card{padding:48px 20px 38px}
+.doodle{font-size:27px}
+
+.intro{grid-template-columns:1fr}
+
+.photo-feature{min-height:290px}
+
+.section{padding:62px 0}
+
+.details{grid-template-columns:1fr}
+
+.topbar{font-size:10px}
+.brand{font-size:18px}
+
+.countdown{gap:6px}
+.time{min-width:60px}
+.time b{font-size:24px}
+
+.search-panel{padding:22px 17px}
+
+.search-row{
+flex-direction:column;
+align-items:stretch
+}
+
+.search-row .btn{width:100%}
+
+}
 </style>
 </head>
 
 <body>
 
-<div class="page">
+<header class="wrap topbar">
+<div class="brand">✿ </div>
+<div class="pill"> </div>
+</header>
 
-    <header class="header">
-        <div class="small">A little time together</div>
+<main>
 
-        <h1>
-		Dành tặng thầy Nikeeee ♡
-		</h1>
+<section class="hero wrap" id="home">
 
-        <div class="subtitle">
-          Cảnh báo hơi sến và hơi dài:))
-        </div>
+<span class="doodle d1">✳</span>
+<span class="doodle d2">♡</span>
+<span class="doodle d3">✿</span>
+<span class="doodle d4">✧</span>
 
-        <div class="line"></div>
-    </header>
+<div class="hero-card">
 
-    <div class="message">
-        "Có những người chỉ đồng hành cùng mình trong một khoảng thời gian,
-        nhưng lại để lại những kỷ niệm mà mình muốn giữ thật lâu."
-        <br>
-        Đây là câu nói khá đúng với tình trạng hiện tại của con á thầy:))) con xin phép xưng hô với thầy là "con - thầy" nhe, tại con thấy cách xưng hô này gần gũi hơn:))<br>
-		Hello thầyyyy, con là Hoàng Phương Linh lớp 12A10 đây ạ :)))
+<div class="kicker">a little invitation· 2027</div>
 
-Có lẽ thầy không nhớ rõ con đâu, vì trong những tiết học, con cũng không phải là một đứa quá sôi nổi hay thường xuyên phát biểu. Nhưng con nghĩ mình sẽ còn nhớ thầy rất lâu, không chỉ vì những bài học thầy đã dạy mà còn vì những điều thầy từng chia sẻ với tụi con. 16 tiết học, mỗi tiết 45p có lẽ là 1 khoảng thời gian không quá dài nhưng từng giây từng phút chưa bao giờ là vô nghĩa cả! <br>
+<h1>
+<span>the little things, the big memories</span>
+</h1>
 
-Ngay từ buổi học đầu tiên, con đã có thiện cảm với thầy qua cách thầy nói chuyện và tương tác với lớp. Con cũng không biết diễn tả thế nào, chỉ là con cảm thấy rất thích cách thầy nhìn nhận và chia sẻ mọi thứ. Có những tiết học mà con không chỉ mong được đến lớp để học thêm kiến thức, mà còn mong được nghe thầy kể thêm những câu chuyện bên ngoài sách vở. Thậm chí, con từng mong đến chiều thứ Năm chỉ để được học tiết của thầy nữa :)))<br>
+<p>Một ngày quan trọng để gom lại tiếng cười, những bức ảnh và cả một khoảng thanh xuân mang tên chúng ta!!</p>
 
-Điều con thích nhất ở những tiết học của thầy là thầy không chỉ dừng lại ở những gì có trong sách. Thầy kể cho tụi con nghe về những trải nghiệm thực tế, những câu chuyện trong cuộc sống và cả những điều mà có lẽ phải đi qua một quãng đường nhất định người ta mới hiểu được. Con nghĩ đó cũng là điều đặc biệt nhất ở một người thầy: không chỉ truyền đạt kiến thức, mà đôi khi còn giúp học trò có thêm một góc nhìn khác về cuộc sống.<br>
-
-Con vẫn nhớ hôm 20/11 đã mạnh dạn xin chụp ảnh với thầy. Bình thường con khá hướng nội, cũng ít khi chủ động xin chụp ảnh với ai, nhưng hôm đó con đã quyết định làm một việc mà bình thường mình sẽ ngại. Nghĩ lại, con thấy may vì mình đã làm vậy. Ít nhất, con vẫn còn một tấm ảnh để nhớ về khoảng thời gian được học thầy. Chỉ tiếc là lúc đó con không biết đó lại là kỉ niệm duy nhất được lưu giữ cùng thầy:((<br>
-
-Con cũng không nghĩ học kỳ 1 lại kết thúc nhanh đến vậy. Hôm thứ Hai, vừa ngủ dậy và đọc được tin nhắn thầy gửi cho lớp, con đã có chút hụt hẫng. Con cứ nghĩ rằng sau khi thi xong, tụi con vẫn sẽ còn những tiết học với thầy, vẫn còn được nghe thầy kể những câu chuyện quen thuộc như trước. Vậy mà mọi thứ lại kết thúc sớm hơn con nghĩ:((( Chắc là vì con là người khá nhạy cảm và sống thiên về cảm xúc nên không dễ để con thực sự quý mến hay mong chờ sự xuất hiện của một ai đó. Nhưng một khi đã có được sự kết nối ấy, con lại rất trân trọng nó. Vì vậy mà con thường thấy khó khăn khi phải nói lời tạm biệt với những người mình yêu quý, rất khó để đối diện với những cuộc chia xa mà thậm chí là đột ngột như này:(( Mặc dù con biết rằng không phải cuộc gặp gỡ nào cũng có thể kéo dài mãi. Hôm đó con đã muốn nhắn cho thầy ròi, có khá nhiều điều muốn nói, nhưng vì còn phải tập trung ôn thi nên con đành để đến bây giờ.<br>
-
-À, thầy còn là giáo viên đầu tiên mà con dám viết gần như tất cả những suy nghĩ, dự định và định hướng của bản thân vào một bài kiểm tra. Bình thường, những điều như vậy con không dễ dàng chia sẻ, nhưng không hiểu sao khi làm bài của thầy, con lại muốn viết thật nhiều. Đến lúc thấy thầy nhập 10 điểm, con còn tưởng thầy nhầm nữa cơ :))) Nhưng dù điểm số thế nào, con vẫn thấy vui vì bài kiểm tra hôm đó đã cho con một dịp để nhìn lại và nói ra những điều mà bình thường con thường giữ trong lòng.<br>
-
-Có lẽ một học kỳ không phải là khoảng thời gian quá dài, nhưng đôi khi chỉ cần một khoảng thời gian ngắn cũng đủ để một người để lại ấn tượng đẹp trong lòng người khác. Với con thầy không chỉ là 1 người thầy, thầy còn là 1 người bạn uy tín để tụi con có thể chia sẻ, người chú trong gia đình để truyền lại những bài học kinh nghiệm khi bước chân ra ngoài xã hội. Con không biết sau này mình sẽ còn gặp được bao nhiêu người thầy, người cô như vậy nữa, nhưng con tin rằng những tiết học và những câu chuyện của thầy sẽ là một trong những ký ức mà con nhớ đến khi nghĩ về những năm tháng cấp ba.<br>
-
- Con kính chúc thầy luôn nhiều sức khỏe, giữ được sự nhiệt tình và cái cách chia sẻ rất riêng của mình. Nếu sau này có dịp gặp lại, con mong vẫn có thể được chào thầy bằng một câu: "Hello thầy, con là Hoàng Phương Linh lớp 12A10 đây ạ" :)))
-
-Còn nếu thầy không nhớ con thì cũng không sao ạ. Vì với con, được gặp và có một khoảng thời gian học cùng thầy đã là một kỷ niệm rất đáng quý rồi. ❤️
-    </div>
-
-    <div class="section-title">
-        — Our little memory —
-    </div>
-
-    <div class="gallery">
-
-        <!-- ẢNH 1 -->
-        <div class="photo">
-            <img src="https://i.postimg.cc/nLGnVPWM/IMG-4748.jpg" alt="Kỷ niệm 1">
-            <div class="caption">Bức ảnh siu cute của 2 thầy trò ♡</div>
-        </div>
+<div class="hero-meta">
+<span>♡ 24.01.2027</span>
+<span>✿ THPT LÝ TỰ TRỌNG</span>
 </div>
-      
 
-    <div class="footer">
-       Cảm ơn thầy vì đã tô thêm một màu ấm áp cho thanh xuân của con♡
-        <br>
-        — Hoàng Phương Linh · 12A10 —
-    </div>
+<button class="btn" onclick="document.querySelector('#invitation').scrollIntoView({behavior:'smooth'})">
+Mở lời mời thuii ↓
+</button>
 
 </div>
+</section>
+
+
+<section class="section wrap" id="invitation">
+
+<div class="section-head">
+
+<div class="eyebrow">01 · A letter for you💕</div>
+
+<h2>Mở lời nhắn của Plinh ♡</h2>
+
+<p>
+Vì ai cũng đều quan trọng và đều là người mà Linh yêu quý nên tui đã viết lời nhắn riêng cho từng người ó nho~
+<br>
+Nhập tên của mình vào để đọc thư mời nha!
+</p>
+
+</div>
+
+
+<div class="search-panel">
+
+<label class="search-label" for="guestSearch">
+Tên của bạn là gì zọ?
+</label>
+
+<div class="search-row">
+
+<input
+id="guestSearch"
+type="text"
+placeholder="Nhập họ và tên..."
+autocomplete="off"
+>
+
+<button class="btn" type="button" id="searchButton">
+TÌM TÊN ♡
+</button>
+
+</div>
+
+<div class="search-results" id="searchResults" aria-live="polite"></div>
+
+<p class="search-hint">
+Mọi người nhập tên mình vào để xem lời nhắn riêng từ Plinh nheee (hong cần ghi họ đâu nha)
+</p>
+
+<p class="search-status" id="searchStatus" aria-live="polite"> </p>
+
+</div>
+
+
+<div class="personal-letter" id="personalLetter">
+
+<div class="section-head" style="margin:34px 0 24px">
+
+<div class="eyebrow">A little note, just for you</div>
+
+<h2 id="letterGreeting">Dear you ♡</h2>
+
+<p>Đây là lời mời mà Plinh dành riêng cho bạn.</p>
+
+</div>
+
+
+<div class="intro">
+
+<div class="note">
+
+<div class="letter-topline">A DATE WITH PLINH · 2027</div>
+
+<h3 id="letterTitle">Hello iu iu của Plinhh! Plinh có vài điều mún nóii</h3>
+
+<p id="letterMessage"> </p>
+
+<div class="stamp">
+SAVE<br>THE<br>DATE!
+</div>
+
+</div>
+
+
+<div class="photo-feature" id="coverPhoto">
+
+<img
+id="guestPhoto"
+src=""
+alt="Ảnh kỷ niệm"
+style="display:none;"
+>
+
+<div class="photo-placeholder" id="photoPlaceholder">
+
+<div style="font-size:42px">📸</div>
+
+<b>MỘT NGÀY ĐÁNG NHỚ</b>
+
+<small>Ảnh kỷ niệm dành riêng cho bạn ♡</small>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</section>
+
+
+<section class="section wrap" id="details">
+
+<div class="section-head">
+
+<div class="eyebrow">02 · Mark your calendar</div>
+
+<h2>Hẹn gặp tất cả mọi người nha! 🗓️</h2>
+
+<p>Hãy nhanh tay note lại ngày này để hong lỡ mất cuộc hẹn đáng yêu nàyy😘💕</p>
+
+</div>
+
+
+<div class="details">
+
+<div class="detail">
+<div class="emoji">📅</div>
+<b>Sáng Chủ nhật ngày 24 tháng 01 </b>
+<span>9g - 10g30</span><br>
+<span>(dành cho ai kẹt khung giờ đầu tiên: 11g30 - 12g30)</span>
+</div>
+
+<div class="detail">
+<div class="emoji">🏫</div>
+<b>Tại sân trường THPT Lý Tự Trọng</b>
+<span>Nơi lưu giữ những khoảnh khắc iu iu cùng những người đáng iuu♡</span>
+</div>
+
+<div class="detail">
+<div class="emoji">🎀</div>
+<b>♡ DRESS CODE ♡</b>
+<span>Pastel & Neutral tones</span><br>
+<span>Hồng pastel · Xanh baby · Be · Kem · Nâu nhạt</span><br>
+<span>Hãy chọn cho mình 1 outfit để chúng ta cùng tạo nên những bức ảnh hài hòa nhất và tô màu cho ký ức thanh xuân của Plinh nhé!</span>
+</div>
+
+</div>
+
+
+<div class="countdown" aria-label="Đếm ngược đến ngày chụp kỷ yếu">
+
+<div class="time"><b id="days">--</b><small>Ngày</small></div>
+<div class="time"><b id="hours">--</b><small>Giờ</small></div>
+<div class="time"><b id="mins">--</b><small>Phút</small></div>
+<div class="time"><b id="secs">--</b><small>Giây</small></div>
+
+</div>
+
+<p style="text-align:center;color:var(--muted);font-size:12px"> Thời gian địa điểm rõ ràng, các iu iu của tui chỉ cần đẹp và lên chụp với tuii<br>
+                                                                                Lướt xuống ik plinh có điều mún nóii
+
+</p>
+
+</section>
+
+
+<section class="wrap section" style="padding-top:10px">
+
+<div class="closing">
+
+<div style="font-size:34px">🧸 💌 ✨</div>
+
+<div class="eyebrow">one day, a thousand memories</div>
+
+<h2>See you there!</h2>
+
+<p> Plinh cũng hiểu sẽ có những 'yêu yêu" hong có đi được vì bận việc riêng, nhưng nếu được thì Plinh rất mong mọi người sẽ đến để cùng Plinh tạo ra những khoảnh khắc đẹp trong ngày kỷ yếu của mình🥹<br>
+Có lẽ điều đẹp đẽ nhất của thanh xuân không nằm ở việc chúng ta đã đi được bao xa, mà là trên chặng đường ấy, chúng ta đã từng có nhau, từng cùng nhau tạo nên những tháng ngày đáng nhớ.<br>
+ Rồi mai này, khi tất cả chỉ còn là kỷ niệm, mong rằng mỗi chúng ta vẫn sẽ thấy thật may mắn và hạnh phúc vì đã từng là một phần trong thanh xuân của nhau!♡
+</p>
+
+<button class="btn" onclick="openModal()">
+OK LUNN, TUI SẼ ĐẾN! ♡
+</button>
+
+</div>
+</section>
+
+</main>
+
+
+<footer class="wrap footer">
+MADE WITH ♡ BY PLINH
+</footer>
+
+
+<div class="modal" id="rsvpModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+<div class="modal-inner">
+
+<button class="close" onclick="closeModal()" aria-label="Đóng">×</button>
+
+<div style="font-size:38px">🎉</div>
+
+<h3 id="modalTitle">Yay, làm sao mà có thể từ chối lời mời đáng iu này được đúng hongg? ♡</h3>
+
+<p>Cảm ơn các iu iu của tui đã nhận lời mời cute nàyyy, Plinh hẹn gặp tất cả mọi người vào ngày 24/01/2027 nhé!</p>
+
+<button class="btn" onclick="closeModal()">
+Okii, chắc chắn rồi!
+</button>
+
+</div>
+</div>
+
+
+<script>
+
+/*
+DANH SÁCH KHÁCH MỜI:
+
+- name: tên khách mời.
+- message: lời nhắn riêng.
+- img: đường dẫn ảnh riêng (không bắt buộc).
+
+Nếu không có ảnh thì xóa dòng img.
+*/
+
+
+const guests = [
+
+{
+name: "Thảo Lê",
+message: `Chơi với nhau được bao lâu rùi mà ảnh chụp chung có lẹt đẹt mấy tấm vậy b? Mà tính ra giờ mình chỉ còn 1 tấm chụp lúc t cưới th là trọn bộ cái album lẹt đẹt của mình rôi ak=))) Tuy ít mà chất lượng ha Tôi yêu cầu em phải đi chụp kỷ yếu với tôi nhé, tôi cho phép em chụp thiệt là nhìu tấm ảnh với 1 người đẹp gái như tôi!!
+Vào lúc: 9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30)
+Thời gian, địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/fbKSmGVy/1797585849611-349546578750708387-2488919623530967024-957e40e4f8ec489fc10a97be1559f790.jpg"
+},
+
+{
+name: "Thảo Minh",
+message: `Tui với bà như thanh mai trúc mã rui ak Minh~~~ Vừa gần nhà vừa chơi với nhau từ cấp 1 lận ó nên kỷ íu của tui chắc chắn hong đựt vắng mặt ruii!! Hôm đó phải mếc cúp cute đẹp gái lên nge để còn có ảnh sau này về già khoe chồng khoe con^^ Thương Minh lắm nên phải đi nge chưa??? Yeuuu~~😘🫶
+Vào lúc:9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/ZRs9D6PD/1797585849669-349546578750708387-2488919623530967024-ab8ae25970c3fa6ed63704bb2bfdd1cd.jpg"
+},
+
+{
+name: "Thiên Thư",
+message: `Cục cưn cũa tuiiii, lúc mới nói chuyện với là lớp 10 ak, hối hận vì đã ko bit cục cưn sớm hơnn, tui quý Xi lắm ó nên kỷ yếu của tui Xi ko được vắng đâu á nha!! Vắng mặt là tui phóng xe về nhà Xi lôi Xi lên chụp vs tui ak!! Yêu lắmmmm💕
+Vào lúc: 9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/9Mg4NyPx/1797585849664-349546578750708387-2488919623530967024-238846f93ed6d58d8588fcd3df0a1f71.jpg"
+},
+
+{
+name: "Phú Kim",
+message: `cục cứt của anh ơi~ E có bit điều gì khiến anh hạnh phúc hơn cả việc đi ỉa hok? Đó là sự xuất hiện của em trong ngày kỷ íu cũa anh ó đồ ngốk ah~~ Dị nên e phải sxep lên chụp dới tui nge, ko là tui bùn, tui khót ak!! iu cục cứt của anh😘
+Vào lúc: 9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian, địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/rFqSZsFX/IMG-6025.jpg"
+},
+
+{
+name: "Nam Anh",
+message: `hi bạn tôii, hy vọng kỷ yếu này b sẽ sắp xếp tgian về chụp chung với tui nhen, tui rất mong chờ sự xuất hiện của b trong buổi chụp kỷ yếu của tuii ak~
+Vào lúc: 9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img: "https://i.postimg.cc/zXqn2vD4/IMG-6028.jpg"
+},
+ {
+    name: "Phương Mai",
+    message: `Tôi yêu cầu bạn mở cuốn lịch ra, mở điện thoại ra và note lại cái lịch để lên trường kỷ yếu với tôi! Kỷ íu của tui sẽ rất là tuỵt zời nếu có sự góp mặt của Mai ó~ Yêu mai~~🫰
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  img:"https://i.postimg.cc/rmZdY5Gr/1797585849561-349546578750708387-2488919623530967024-91df9090b09620f30d986e50e0382f73.jpg"
+  },
+  {
+    name: "Anh Thư",
+    message: `Thư ơi Thư, Thư mở lịch ra coi ngày 24/1 hình như có sự kiện gì kìa!! Đó là ngày kỷ yếu của tui chớ gì nữaaaaaa^^ Hôm đó tui lót dép ngồi đợi Thư tới ak nha, Thư phãi tới chụp với tui nge🥹 iu Thư nhìu~😘
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g) 
+Thời gian, địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/X7nw1qNT/IMG-6026.jpg"
+  },
+  {
+    name: "Trâm Anh",
+    message: ` Bông ưi Bông ak, tuy chưa chơi dc lâu mà cũng ko gọi là quá mức thân thiết nhưng mà tui thiệt xự là siu siu qúy Bông, nên tui mong kỷ yếu của tui Bông sắp xếp công chiện đễ lên chụp với tui vài tấm hình để lưu giữu kũy nịm ngennn!! Yêu Bông nhìuuuuuu💞 moahh~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`, 
+img:"https://i.postimg.cc/zXqn2vD0/IMG-6032.jpg"
+  },
+  {
+    name: "Khả Di",
+    message: `Lucy~~~ 24/1 bà sắp xếp tgian lên chụp với tui tí nho Cy oiiiii~ Bà hok tới tui khóc á, tui khóc to lắm á, nên bà phải tới nge!! iu lúm~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/MKzy3HZF/IMG-6029.jpg"
+  },
+  {
+    name: "Hải Nhật",
+    message: `Cục cưnnnn~~ 24/1 em phải lên chụp kỷ yếu với chị nge chưaa!!! Tui cho phép em mếc cúp thật xuynh gái đễ chụp hình với tôi!! Nói chớ em ráng sắp xếp lên chụp với chị nhen, Nhật hong lên chị bùn lắm ak, khóc to lun ó~ Yêu Nhậtttttttt🫰💕
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian, địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/4NXz2y48/IMG-6030.jpg"
+  },
+  {
+    name: "Song Thư",
+    message: `hihhihihihi bạn toi ơiii~ Kỷ íu của tui bà nhớ lên nha, lên chụp vài kĩu ảnh với tui nheee, iu Thư~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/NG66xmtV/IMG-6034.jpg"
+  },
+  {
+    name: "Trí Dũng",
+    message:`Zũn ơi tui quý ông lắm ak, nên kỷ yếu của tui ông phải có mặt nho, ko có là tui buồn lắm á, tui buồn là tui bờ lóc ông ak!!
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/jdRz32qg/IMG-6031.jpg"
+  },
+  {
+    name: "Thanh Trúc",
+    message: `Trúc iu oi, ngày kỷ yếu của tui sẽ tuỵt zời hơn nếu như có sự xuất hiện của bà ó~ Nên bà nhớ đi nha, hong đi tui bùn lắm:( nên hôm đó nhớ tới góp vui với tui nhen!
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/NG66xmtV/IMG-6034.jpg"
+	}, 
+   {
+    name: "Mỹ trâm",
+    message: `Ngày kỷ yếu của tui sẽ trọn vẹn hơn rất nhiều nếu có sự góp mặt của Trâm ó, nên Trâm ráng sắp xếp lên chụp với tui 1 tí nge, bọn mình chỉ có 1 tấm ò:(( tui mún nhìu hơnnn, nên ngày đó Trâm nhớ lên nhen, iu Trâm nhìuuu~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/ydpJr0h2/1797585849657-349546578750708387-2488919623530967024-0e69fd9b53551c77d9dc15598e5f47d6.jpg"
+	},
+   {
+    name: "Hà Thanh",
+    message: `Helo bà nha, tui mún mời bà đi kỷ íu của tui ó, nhma bà hok có quyền từ chối đâu nha, phãi lên cho tui ó>< iu HThanhhh~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+    img:"https://i.postimg.cc/rwfnVwk9/1797590358283-349546578750708387-2488919623530967024-74607554796bbb18df6be3d71eeb426f.jpg"
+	},
+   {
+    name: "Minh Anh",
+    message: ` MAnh oiii, tui mún mời MAnh đi kỷ yếu của tui, tui mún lưu giữ kỷ nịm với gái đẹp ak>< Nên MAnh sắp xếp công chiện lên chụp với tui vài bộ ảnh nhoooo, iu MAnh nhìuuuu~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!`,
+img:"https://i.postimg.cc/zXqn2vD4/IMG-6028.jpg"
+	},
+   {
+    name: "Thuyên Quyên",
+    message: `quyên uii, 24/1 tui chụp kỷ íu ó, Quyên sxep lên chụp với tui vài tấm nhe, iu Quyên nhìuuuuu~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/zXqn2vD0/IMG-6032.jpg"
+	},
+  {
+    name: "Hoài An",
+    message: `Tui với An học c2 chung với nhao rui bây giờ học chung chỗ lí nữa chớ, có zuyên qó ò~~ Kỷ yếu của tui An sắp xếp tgian lên chụp với tui nhenn! iu An nhìu lúm^^
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/zXqn2vD0/IMG-6032.jpg"
+	}, 
+   {
+    name: "Khánh Ngân",
+    message: ` Ngân!!! Tui thương Ngân dữ dằn lắm á Ngân!!! KỶ YẾU CỦA TUI NGÂN PHẢI LÊN NHA!!!KO ĐƯỢC TRỐN NHA!! Ngân hong lên chắc tui khóc lun ó, t khóc to lắm nha Ngân nha, vừa khóc vừa rút tim mấy bài post ig của Ngân á nha Ngân!! Hihihihhi, iu Ngân nhìu~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/fTMxqyWv/IMG-6036.jpg"
+	},
+  
+   {
+    name: "Khánh Linh",
+    message: `LINH!!! KỶ YẾU CỦA TUI BÀ PHẢI LÊN NHA!! BÀ KO LÊN LÀ TUI ĐI RAO CHO NGUYÊN LỚP TOÁN BÀ ĐƠN PHƯƠNG ÔNG T GIẤU TÊN ĐÓ NHA!! Yêu Linh lắm nên Linh phải lên chụp với tui ớ, ko lên tui bùn vữ lun ak:(( Yêu Linhh~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/bNqQVrYm/IMG-6033.jpg"
+	},
+   {
+    name: "Thiên Ngân",
+    message: `NGÂN!!! Tui nhớ bà dữ lúm ak, kỷ yếu sẽ là nơi chúng ta nối lại tình xưa với nhaooo~~ Nên hôm đó bà nhớ lên chụp với tui để người ta bit mình còn chơi nge!! Moãi iêuuu~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/V6krRKtr/1797585849644-349546578750708387-2488919623530967024-76e879262c94cf23e010bb04c6110a54.jpg"
+	},
+   {
+    name: "Khánh Ngọc",
+    message: `Ngọc iu zấu, tui rất là mong bà sẽ đến tham dự kỷ yếu của tui ak, bà nhớ lên nge, bà hong lên tui bùn lắm ak Ngọc ak:(( Toi cho phép em lên chụp với toi nhìu kĩu ảnh để làm tư liệu quý, lỡ sau này tui nổi tiếng còn có cái lấy ra khoe với thiên hạ nge^^
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/X7nw1qNT/IMG-6026.jpg"
+	},
+  {
+    name: "Thùy Nhi",
+    message: `BING BOONGGG!! 24/1 bà nhớ lên để xem tui đẹp géi ntnao nho, rôi chụp với tui vài kĩu ảnh để ngta bit mình còn chơi chung hennn!! Yêu Nhiiii~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+	}, 
+   {
+    name: "Bảo Trân - Maika",
+    message: `Maika!!! Ngồi cạnh nhau lâu như vậy, lên bảng chung với nhau nhìu lần ở lớp cô Chiêu An như dị, MÀ TẠI SAO CHÚNG TA CHƯA CÓ 1 TẤM ẢNH NÀO??? Nên là kỷ yếu của tui bà nhớ đi nhaa, thương lắm bạn tôi ơi~~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/X7nw1qNT/IMG-6026.jpg"
+	},
+   {
+    name: "Chị Nhật Nguyên",
+    message: `Tính ra em cũng hogn biết sao được chị phô lô ig lun, lúc đó thấy chị phô lô em sướng tê người luông ak, xong gồi được nchuyen rồi giữ chuỗi vs gái đệp, sướng dì đâu mak sướng😋 Nếu đựt chụp chung với chị 1 bức ảnh thì còn gì bằng NHỈIIII
+	Chị uiiiiiiiii, ngày ấy sắp đến ruiii^^ Chị sắp xếp về chụp với em 1 tấm ảnh nho~ Buổi Kỷ yếu sẽ tuỵt zời hơn khi có sự góp mặt của chị ớ, iu chị Nhìuuuuu~~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+	img:"https://i.postimg.cc/yY7Fpx6t/IMG-6027.jpg"
+	},
+  {
+    name: "Anh tôi - Đăng Khoa",
+    message: `Nha đầu ngốc ak! Ngày 24/1 tôi cho phép anh lên chụp hình với tôi nhé! Nhớ lên để xem em gái mình đẹp gái ntnao nhé! Còn ngồi đó làm gì nữa?? Lấy giấy lấy bút ra note đi trời!? Nhớ đi nha 2, ko có 2 út bùn lúm,moãi iêuuu~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/05hpxnCH/IMG-6039.jpg"
+	}, 
+   {
+    name: "Madam Panasonic Giang",
+    message: `Tấm thiệp mời cute như người viết, thời gian địa điểm rõ ràng, chị chỉ việc đẹp và lên chụp với tôi!! hihihi nhưng mà đừng có nổi hơn tui nge, tui thấy chị nổi hơn tui là tui lấy bông tẩy trang tui chùi liền ak^^ moãi iuuuu~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/HL28XqrG/1797585849585-349546578750708387-2488919623530967024-ddbadef82333e8c5b073f2e3899144ff.jpg"
+	},
+  {
+    name: "Dì Lucy",
+    message: `Dì ơi dì àaa~ Kỷ yếu của Na sẽ ve ri tuỵt zời khi có sự xuất hiện của dì ak>< Nên dì phải đi ngen!!!!! PHẢI ĐI CHO BẰNG ĐỰT AK!! moãi iu dìii~~~~~~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/rFqSZsFX/IMG-6025.jpg"
+	}, 
+   {
+    name: "Đặng Dũng",
+    message: `Gửi người bạn to con của tôi, kỷ yếu của tôi sẽ trọn vẹn hơn nếu có sự góp mặt của bạn!! Nên mong b sắp xếp tgian lên chụp với tui nhannn~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/zXqn2vD4/IMG-6028.jpg"
+	},
+   {
+    name: "Sunny - cục nợ",
+    message: `Heyyy you, tui cho phép em lên chụp kỷ yếu với tui ó nho, thương lắm mới cho lên đó nge,chụy em gì toàn ảnh hồi nhỏ, lớn ko thấy chụp chung tấm nào LÀ SAO MÁ?? Hihihhi nên rảnh thì lên chụp với tui nge, moãi iêu~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+  	img: "https://i.postimg.cc/8k43ZSK0/1797594992452-349546578750708387-2488919623530967024-75d818ae0557bdb92b0afb4e9bfe4959.jpg"
+	},
+   {
+    name: "Bích Ngọc",
+    message: `Bo ơiiiii, tui bit chắc chắn kỷ yếu lớp tui bà sẽ tới roi:))) nhma tui vẫn sẽ ghi thư mời cho bà vì ngkh là ngkh còn tui là tui, nên tui vẫn ghi thư mời cho bà, hi vọng sẽ chụp dc với bà vì tui thiệt xự quý bà ak, những vấn đề khác tui hong quan tâm vì bà tht xự rất là tốt nên tui quý bà vờ lờ Bo ak, iu lúm~~~
+Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/X7nw1qNT/IMG-6026.jpg"
+},
+ {
+    name: "anh Quang, chị Lê",
+    message: `Kính mời anh Quang chị Lê hữu zuyên lên trường chụp với em mấy kỉu ảnh, hôm đó cảm thấy buồn chán thì lên góp zui với e ngen!!
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/zByM4pJs/IMG-9521.png"
+},
+{
+ name: "Minh Đăng",
+    message: ` Haizz biết b chắc chắn tới r nhma con Nhím nó bắt t làm cái thư này cho b đó, nên thui tui sẽ mời ông với tư cách là bạn của Đăng chứ ko phải là bạn của Nhím, hi vọng bữa đó Đăng SÉ LÊN NHA!! hihhihihihi thương lắm ông ba tôi ơi!! 
+	Điều kiện tham gia: Dắt theo anh trai/ em trai(16+)/ bạn trai (bạn là con trai) đẹp trai lên để chụp hình chung vs tui! Ko dắt theo thì tui ko cho lên
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/FHNbm9SL/IMG-5468.jpg"
+},
+{
+    name: "Anh Trúi",
+    message: `Con mời ông ba 1 của con lên dự lễ kỉ íu của con, chúng ta sẽ cùng chụp ảnh gia đình nha ba!! Có ba có má có con, làm bộ ảnh gia đình nhỏ hạnh phúc to nha ba!! Nhớ kêu bà má dắt ông chồng tên Khang ủa con lên chụp với con nha ba!!
+	Điều kiện tham gia: Dắt theo anh trai/ em trai(16+)/ bạn trai (bạn là con trai) đẹp trai lên để chụp hình chung vs na! Ko dắt theo thì na chặn cổng ko cho lên
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/zXqn2vD0/IMG-6032.jpg"
+},
+{
+    name: "Thụy Khanh",
+    message: `Khanh iu iu nhớ lên dự kỷ íu của tui nghe!! tui sẽ gất vui nếu Khanh lên chụp vs tui ó~~~ iu Khanh nhìuuuuuuu
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/MKzy3HZF/IMG-6029.jpg"
+},
+{
+    name: "Bách iu iuu",
+    message: `Bách iu iu của chịii, lúc đầu chị ko biết e là ai đâu, chị thấy fl ig chị xong chị thấy e có cái vibe cưng quá tr cưng luôn, chị có stalk xong biết e cũng chung trường, mà hong biết e ở lớp nào á, c cũng đi dạo trong trg đồ mà ko thấy Bách luôn á:)) Mà chị kiểu sợ Bách hong nhận ra chị ngoài đời tại trên mạng chị cũng ổn lào dữ=))))) nên chị cũng ngại bắt chuyện luôn, sau này chị chịu khó tìm hơn thì chị có thấy Bách nèe, iu vô cùng lun í, ngay từ lúc e fl chị chị đã muốn kiểu thân vs e luôn rừ!!! nên nay chị đã dùng hết sự tự tin của chị, để chị gửi thư mời e đến kỉ íu của chị>< có thể hôm đó em cũng sẽ bận gì đó hong đi dc nhma hi vọng là thứ này cũng sẽ bày tỏ được cái sự quý mến của chị với emmm,mong 2 đứa mình sẽ tương tác với nhau nhìu nhìu khi gặp nhaooooo, iu lắm Bách uiii!!
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/zXqn2vD0/IMG-6032.jpg"
+},
+{
+    name: "Thanh Ngân",
+    message: `Ngân ưi, tui quý bà lúm hihi, cục cứt nóng bỏng của tui, hôm tui kỷ íu tui cũng mún bà tới chụp vs tui 1 tấm ak, iu lắm bạn tôy ơi!! 
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/X7nw1qNT/IMG-6026.jpg"
+}, 
+{
+    name: "Nhím",
+    message: `Nhím ơi, nói ko phải khen chớ tht sự là bà ồn vl luôn á, ê ồn tới mức t ko tưởng tượng dc luôn á, nể bà cái là nói quài nói ko nghỉ, nhma thíu thì cũng yên tĩnh thiệt:)))) Nhím cheo ơi tui KÍNH MỜI NHÍM CHEO ĐI KỶ YẾU CỦA TUI, tui làm theo nguyện vọng của bà r đó bà ưng cái bụng bà chưa? thương lắm bà má tôi ơi!
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/ZKf9Bz6r/1K80P4IG4-C67J0B.jpg"
+},
+{
+    name: "Thiên Phước ",
+    message: `Đô phin ak, ngày đó nếu đô phin sxep dc tgian thì lên chụp với tui, với mấy ní 94 1 tấm để ôn lại kỉ nịm nhe! Tui mời cũng chỉ mấy đứa thui nên sxep dc thì lên chơi 1 xíu rui về cũng dc ak♡♡♡♡♡♡♡♡♡
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/Kv4w6Pqj/IMG-20231120-190203-Original.jpg"
+},
+{
+    name: "Hữu Trí",
+    message: `Trí b sắp xếp dc tgian thì lên chơi với tui tí nge! Mặc dù ko nch trực tiếp nhiều mà hình như là ko có tương tác luôn:))nhma tui vẫn quý b nên kỷ íu sxep tgian lên chới với tui tí nge!
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/zXqn2vD4/IMG-6028.jpg"
+},
+{
+    name: "Nhật Minh",
+    message: `Minh b tôi sxep dc tgian rảnh thì lên chơi vs tui tí nha, có gì chụp chung với mấy đứa 94 ôn lại kỉ nịm với bạn cũ tí^^ Nếu sxep dc thì lên nhe, sợ chỉ có mình NAnh thì nó cũng ngại mà tui chỉ có mời mấy ng ak tại có nhiều đứa thì ít nói chuyện quá (có người thì t lại ngại ko dám mời tại sợ bị ổng từ chối lời mời ak:))chắc ko cần nói cũng bit là ai he) 
+	Nên có gì sxep lên chơi tí rui về nhen!!
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/fTMxqyWv/IMG-6036.jpg"
+},
+{
+    name: "Trúc Lam",
+    message: `t khổ b vs con nhím qs luôn á b ơi? 24/1 nhớ lên kỷ yếu vs tui nhe, ngày đó bà ko tới tui làm con chó luôn=))
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/bNqQVrYm/IMG-6033.jpg"
+},
+{
+    name: "Quang Cẩn",
+    message: `Cẩn b sxep tgian lên chơi với tui nhên! Sẵn làm 1 tấm với mấy ní 94 để ôn lại kỉ nịm luông ngeee
+	Mời cũng ít ak nên nếu sxep dc tgian thì lên tí rui về nhen bạnnn
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/kGS15ck0/IMG-3381.jpg"
+},
+{
+    name: "Khánh Ngân (a8)",
+    message: `tui mời Ngân tới chụp kỷ íu vs tui ngen Ngân, nhớ đi nge Ngân, bế theo em của ông Vũ luôn củng dc ak:333
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/yY7Fpx6t/IMG-6027.jpg"
+},
+{
+    name: "Gia Huy",
+    message: `Huy oi ông nhớ tới ngày kỷ yếu của tui nghe Huy, ở đó ông tha hồ ôm hun Nhật Minh luôn ngen
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/yY7Fpx6t/IMG-6027.jpg"
+},
+{
+    name: "Gia Nghi",
+    message: `Cục cưn ak, tui cho phép cục cưn đi kỷ íu của tui ak>< lên để coi mấy con rắn lớp tui nge^^ iu lúm
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/fTMxqyWv/IMG-6036.jpg"
+},
+{
+    name: "Hoàng Tiến",
+    message: `Tiến đao bạn tôiiii, quý bạn lắm nên nay tui bày tỏ cái sự quý mến này bằng cách viết thư mời bạn lên chụp kỷ yếu với tui nề:33 níu bạn rảnh sxep tgian lên chơi với tui tí nhen!
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/bNqQVrYm/IMG-6033.jpg"
+},
+{
+    name: "Uyên Nhi",
+    message: `Nhi iu iu của tui hôm đó nhớ lên chụp với tui 1 tấm kỷ íu nhoooo, iu lắm mà chưa có 1 tấm chụp chung nào hết!! Sắp xếp tgian lên chụp với tui ngen iu iu!!
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/zXqn2vD0/IMG-6032.jpg"
+},
+{
+    name: "Minh Hồng",
+    message: `Hi baeeeeee! Long time no see, I really miss you, bae🥹 biết là cục cưn ở bển rùiii, hong có vìa dc nhma tui vẫn sẽ viết thư mời này cho cục cưn, để cục cưn bit dù có ở đâu thì tui vẫn rất là quý cục cưnnn, có gì thì mình dự kỷ yếu online nha cục dàngggg!! Love youuuuu~
+	`,
+img:"https://i.postimg.cc/rFqSZsFX/IMG-6025.jpg"
+},
+{
+    name: "Nam Khánh",
+    message: `Heluuu Khánh bạnnn, tui hi vọng Khánh sẽ sắp xếp được tgian rảnh để lên chụp với tui 1 kỉu ảnh để đời🥹 Để sau này ông có nổi tiếng tui còn có cái để đi khoe với làng xóm^^ Hi vọng Khánh sẽ có mặt trong bủi chụp kỷ íu cũa tuiii, thương lắm bạn cùng phòng thi của tui ơiii~~
+	Vào lúc:  9g - 10g30 sáng ngày 24/1/2027 (nếu bận thì 11g30 - 12g30 nho~) 
+Thời gian và địa điểm cũng như dress code ở phía dưới có nhắc á nhenn!!!`,
+img:"https://i.postimg.cc/zXqn2vD4/IMG-6028.jpg"
+}
+];
+
+
+
+// KHỞI ĐỘNG WEBSITE
+
+function initInvitationPage() {
+
+  const searchInput = document.getElementById('guestSearch');
+  const searchButton = document.getElementById('searchButton');
+  const resultsBox = document.getElementById('searchResults');
+  const statusText = document.getElementById('searchStatus');
+  const personalLetter = document.getElementById('personalLetter');
+
+  const photo = document.getElementById('guestPhoto');
+  const placeholder = document.getElementById('photoPlaceholder');
+
+
+  // 1. CHUẨN HÓA TÊN, BỎ DẤU
+
+  function normalizeText(value) {
+
+    return String(value || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/gi, 'd')
+      .toLowerCase()
+      .trim()
+      .replace(/\s+/g, ' ');
+
+  }
+
+
+  // 2. MỞ THƯ RIÊNG
+
+  function openGuestLetter(guest) {
+
+    document.getElementById('letterGreeting').textContent =
+      'Dear ' + guest.name + ' ♡';
+
+    document.getElementById('letterTitle').textContent =
+      'Heloooo, ' + guest.name + '!';
+
+    document.getElementById('letterMessage').textContent =
+      guest.message || 'Một lời nhắn nhỏ nhỏ, iu iu dành riêng cho bạn ♡';
+
+
+    // ẨN ẢNH CŨ TRƯỚC KHI MỞ ẢNH MỚI
+
+    photo.onload = null;
+    photo.onerror = null;
+
+    photo.style.display = 'none';
+    placeholder.style.display = 'block';
+
+    photo.removeAttribute('src');
+
+
+    // NẾU KHÁCH CÓ ẢNH
+
+    if (guest.img && guest.img.trim() !== '') {
+
+      const imageURL = guest.img.trim();
+
+      // Chỉ hiện ảnh khi tải thành công
+
+      photo.onload = function () {
+
+        photo.style.display = 'block';
+        placeholder.style.display = 'none';
+
+      };
+
+      // Nếu ảnh lỗi thì hiện khung mặc định
+
+      photo.onerror = function () {
+
+        photo.style.display = 'none';
+        placeholder.style.display = 'block';
+
+        statusText.textContent =
+          'Ảnh của ' + guest.name + ' không tải được, thư vẫn mở bình thường ♡';
+
+      };
+
+      photo.src = imageURL;
+
+    }
+
+
+    personalLetter.classList.add('show');
+
+    statusText.textContent =
+      'Đã mở thư dành riêng cho ' + guest.name + ' ♡';
+
+    personalLetter.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start'
+    });
+
+  }
+
+
+  // 3. TÌM KIẾM KHÁCH MỜI
+
+  function showGuestResults() {
+
+    const query = normalizeText(searchInput.value);
+
+    resultsBox.innerHTML = '';
+
+    personalLetter.classList.remove('show');
+
+    if (!query) {
+
+      statusText.textContent = 'Mọi người nhập tên của mình vào đây nha ♡';
+
+      return;
+
+    }
+
+    const matches = guests.filter(function (guest) {
+
+      return guest.name &&
+        normalizeText(guest.name).includes(query);
+
+    });
+
+
+    if (matches.length === 0) {
+
+      statusText.textContent =
+        'Úiii, có nhầm tên hong zị iu ơi? Thử lại ik!';
+
+      return;
+
+    }
+
+
+    matches.forEach(function (guest) {
+
+      const button = document.createElement('button');
+
+      button.type = 'button';
+
+      button.className = 'guest-result';
+
+      button.textContent = '♡ ' + guest.name;
+
+      button.addEventListener('click', function () {
+
+        openGuestLetter(guest);
+
+      });
+
+      resultsBox.appendChild(button);
+
+    });
+
+
+    statusText.textContent =
+      'Đã tìm thấy ' + matches.length + ' kết quả! Có phải tên của iu iu hong nèe?';
+
+  }
+
+
+  searchButton.addEventListener('click', showGuestResults);
+
+
+  searchInput.addEventListener('keydown', function (event) {
+
+    if (event.key === 'Enter') {
+
+      showGuestResults();
+
+    }
+
+  });
+
+
+  // 4. HIỆU ỨNG NƠ RƠI
+
+  window.openModal = function () {
+
+    document.getElementById('rsvpModal').classList.add('show');
+
+    confetti();
+
+  };
+
+
+  window.closeModal = function () {
+
+    document.getElementById('rsvpModal').classList.remove('show');
+
+  };
+
+
+  function confetti() {
+
+    const symbols = ['🎀', '🎀', '♡', '✿', '✦'];
+
+    for (let i = 0; i < 45; i++) {
+
+      const el = document.createElement('span');
+
+      el.className = 'confetti';
+
+      el.textContent =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+      el.style.left = Math.random() * 100 + 'vw';
+
+      el.style.animationDelay = Math.random() * 1.5 + 's';
+
+      el.style.animationDuration =
+        (3 + Math.random() * 2) + 's';
+
+      el.style.fontSize =
+        (16 + Math.random() * 18) + 'px';
+
+      document.body.appendChild(el);
+
+      setTimeout(function () {
+
+        el.remove();
+
+      }, 5500);
+
+    }
+
+  }
+
+
+  document.getElementById('rsvpModal').addEventListener('click', function (event) {
+
+    if (event.target.id === 'rsvpModal') {
+
+      window.closeModal();
+
+    }
+
+  });
+
+
+  // 5. ĐẾM NGƯỢC
+
+  const target = new Date('2027-01-24T08:00:00+07:00').getTime();
+
+
+  function tick() {
+
+    const diff = target - Date.now();
+
+    const ids = ['days', 'hours', 'mins', 'secs'];
+
+    if (diff <= 0) {
+
+      ids.forEach(function (id) {
+
+        document.getElementById(id).textContent = '00';
+
+      });
+
+      return;
+
+    }
+
+
+    document.getElementById('days').textContent =
+      Math.floor(diff / 86400000);
+
+    document.getElementById('hours').textContent =
+      String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+
+    document.getElementById('mins').textContent =
+      String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+
+    document.getElementById('secs').textContent =
+      String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+
+  }
+
+
+  tick();
+
+  setInterval(tick, 1000);
+
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initInvitationPage);
+} else {
+  initInvitationPage();
+}
+
+</script>
 
 </body>
 </html>
